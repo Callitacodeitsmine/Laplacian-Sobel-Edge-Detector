@@ -16,6 +16,7 @@ A Python script using **OpenCV**, **NumPy**, and **Matplotlib** that loads an im
    <img src="Result/input_sobel_x.jpg" width="200">
    <img src="Result/input_sobel_y.jpg" width="200">
 </div>
+
 ## Prerequisites
 - **Python 3.8+**
 - **Required Packages:**
